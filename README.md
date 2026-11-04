@@ -36,65 +36,7 @@ A modern Android Weather Forecast application built with **Kotlin** using the **
 
 ---
 
-## 📂 Project Structure
 
-```
-WeatherApp/
-│
-├── app/
-│   ├── activities/
-│   ├── adapters/
-│   ├── api/
-│   ├── models/
-│   ├── repository/
-│   ├── ui/
-│   ├── viewmodel/
-│   └── utils/
-│
-├── res/
-├── AndroidManifest.xml
-└── build.gradle
-```
-
----
-
-## 📸 Screenshots
-
-<img width="297" height="326" alt="WhatsApp Image 2026-07-26 at 3 22 37 PM" src="https://github.com/user-attachments/assets/98adf3f9-6423-4697-8703-8cf6e0be1624" />
-<img width="765" height="1600" alt="image" src="https://github.com/user-attachments/assets/102aef42-cd94-4a79-9594-6add60c072ea" />
-
-
----
-
-## 🚀 Installation
-
-### 1. Clone the Repository
-
-```bash
-git clone https://github.com/YOUR_USERNAME/weather-forecast-app-android.git
-```
-
-### 2. Open in Android Studio
-
-Open the project using the latest version of **Android Studio**.
-
-### 3. Get an API Key
-
-Create a free account at:
-
-https://openweathermap.org/api
-
-Generate your API key.
-
-### 4. Configure the API Key
-
-Replace the placeholder API key in the project with your own.
-
-### 5. Build & Run
-
-Run the application on an Android emulator or physical Android device.
-
----
 
 ## 📊 App Features
 
@@ -111,27 +53,6 @@ Run the application on an Android emulator or physical Android device.
 
 ---
 
-## 🏗️ Architecture
-
-The application follows the **MVVM (Model-View-ViewModel)** architecture.
-
-```
-UI
- │
- ▼
-ViewModel
- │
- ▼
-Repository
- │
- ▼
-Retrofit API
- │
- ▼
-OpenWeatherMap
-```
-
----
 
 ## 🔮 Future Improvements
 
@@ -146,32 +67,7 @@ OpenWeatherMap
 
 ---
 
-## 📚 Learning Outcomes
 
-This project helped me gain practical experience in:
-
-- Android Development
-- Kotlin Programming
-- REST API Integration
-- MVVM Architecture
-- JSON Parsing
-- RecyclerView
-- Location Services
-- Material Design
-- Git & GitHub
-
----
-
-## 🤝 Contributing
-
-Contributions are welcome!
-
-1. Fork the repository.
-2. Create a feature branch.
-3. Commit your changes.
-4. Submit a Pull Request.
-
----
 
 ## 📄 License
 
